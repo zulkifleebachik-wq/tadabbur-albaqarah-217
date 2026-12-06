@@ -10,4 +10,4 @@ Kandungan: kaitan ayat 216–217, sebab turun ayat, timbangan dosa, erti musyrik
 
 Terjemahan: Tafsir Pimpinan ar-Rahman (Basmeih). Rujukan (Maktabah Shamela): Ibn Kathīr (Ṭ. Ibn al-Jawzī) 2/139–142 · al-Ṭabarī, Jāmi‘ al-Bayān 4/301 · al-Sa‘dī, Taysīr al-Karīm al-Raḥmān hlm. 97–98 · Ibn ‘Āshūr, al-Taḥrīr wa al-Tanwīr 2/323 · Ibn Manẓūr, Lisān al-‘Arab 10/449, 13/317 · al-Tirmidhī no. 2140.
 
-Disemak ATV + PA, 6 Disember 2026.
+Disemak ATV + PA (dua pusingan), 6 Disember 2026.
